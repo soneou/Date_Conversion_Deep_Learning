@@ -1,0 +1,9 @@
+# Only the code and the final model are published
+*
+!.gitignore
+!*.py
+!run_experiments.sh
+!requirements.txt
+!results_generated/
+!results_generated/attention.pt
+!results_generated/metrics.json

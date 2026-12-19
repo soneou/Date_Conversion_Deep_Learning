@@ -1,0 +1,610 @@
+{
+  "data": {
+    "raw_lines": 12000,
+    "after_dedup": 11993,
+    "duplicates_removed": 7,
+    "split_sizes": {
+      "train": 21594,
+      "val": 2399,
+      "test": 1200
+    },
+    "src_vocab_size": 37,
+    "tgt_vocab_size": 12,
+    "src_vocab": [
+      "<pad>",
+      "<unk>",
+      " ",
+      ",",
+      "-",
+      "/",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p",
+      "r",
+      "s",
+      "t",
+      "u",
+      "v",
+      "y"
+    ],
+    "max_src_len": 18,
+    "year_range": [
+      500,
+      2030
+    ],
+    "n_formats": 48,
+    "formats": [
+      [
+        "dd Month yyyy",
+        978
+      ],
+      [
+        "dd month yyyy",
+        905
+      ],
+      [
+        "dd Mon yyyy",
+        789
+      ],
+      [
+        "dd mon yyyy",
+        754
+      ],
+      [
+        "Month dd yyyy",
+        495
+      ],
+      [
+        "dd Month yyy",
+        483
+      ],
+      [
+        "Month dd, yyyy",
+        476
+      ],
+      [
+        "month dd yyyy",
+        458
+      ],
+      [
+        "dd month yyy",
+        458
+      ],
+      [
+        "month dd, yyyy",
+        450
+      ],
+      [
+        "mon dd, yyyy",
+        419
+      ],
+      [
+        "Mon dd, yyyy",
+        408
+      ],
+      [
+        "Mon dd yyyy",
+        403
+      ],
+      [
+        "mon dd yyyy",
+        388
+      ],
+      [
+        "dd mon yyy",
+        371
+      ],
+      [
+        "dd Mon yyy",
+        357
+      ],
+      [
+        "Month dd yyy",
+        223
+      ],
+      [
+        "month dd yyy",
+        219
+      ],
+      [
+        "month dd, yyy",
+        217
+      ],
+      [
+        "Mon dd, yyy",
+        204
+      ],
+      [
+        "mon dd yyy",
+        195
+      ],
+      [
+        "Month dd, yyy",
+        195
+      ],
+      [
+        "d month yyyy",
+        187
+      ],
+      [
+        "mon dd, yyy",
+        185
+      ],
+      [
+        "Mon dd yyy",
+        177
+      ],
+      [
+        "d Month yyyy",
+        157
+      ],
+      [
+        "d mon yyyy",
+        147
+      ],
+      [
+        "d Mon yyyy",
+        131
+      ],
+      [
+        "month d yyyy",
+        102
+      ],
+      [
+        "month d, yyyy",
+        84
+      ],
+      [
+        "d Month yyy",
+        82
+      ],
+      [
+        "Month d yyyy",
+        80
+      ],
+      [
+        "Mon d, yyyy",
+        79
+      ],
+      [
+        "d month yyy",
+        78
+      ],
+      [
+        "Month d, yyyy",
+        73
+      ],
+      [
+        "mon d, yyyy",
+        70
+      ],
+      [
+        "mon d yyyy",
+        69
+      ],
+      [
+        "Mon d yyyy",
+        68
+      ],
+      [
+        "d mon yyy",
+        66
+      ],
+      [
+        "d Mon yyy",
+        63
+      ],
+      [
+        "month d, yyy",
+        46
+      ],
+      [
+        "Month d yyy",
+        35
+      ],
+      [
+        "Mon d yyy",
+        32
+      ],
+      [
+        "Mon d, yyy",
+        31
+      ],
+      [
+        "Month d, yyy",
+        29
+      ],
+      [
+        "month d yyy",
+        28
+      ],
+      [
+        "mon d yyy",
+        25
+      ],
+      [
+        "mon d, yyy",
+        24
+      ]
+    ],
+    "generated_sizes": {
+      "train": 12000,
+      "val": 1200,
+      "test": 1200
+    }
+  },
+  "config": {
+    "data": "date_data.txt",
+    "epochs": 100,
+    "batch_size": 128,
+    "lr": null,
+    "patience": 10,
+    "min_steps": 2000,
+    "train_frac": 1.0,
+    "extra": "generated",
+    "seed": 42,
+    "out": "results_generated"
+  },
+  "device": "cuda",
+  "results": {
+    "exact_match": 1.0,
+    "char_accuracy": 1.0,
+    "year_accuracy": 1.0,
+    "month_accuracy": 1.0,
+    "day_accuracy": 1.0,
+    "valid_date_rate": 1.0,
+    "params": 466252,
+    "train_seconds": 56.6,
+    "epochs_run": 12,
+    "best_val_exact": 1.0,
+    "n_test_errors": 0,
+    "errors": [],
+    "by_format": {
+      "dd Month yyyy": {
+        "acc": 1.0,
+        "n": 89
+      },
+      "dd month yyyy": {
+        "acc": 1.0,
+        "n": 87
+      },
+      "dd mon yyyy": {
+        "acc": 1.0,
+        "n": 75
+      },
+      "dd Mon yyyy": {
+        "acc": 1.0,
+        "n": 72
+      },
+      "Month dd yyyy": {
+        "acc": 1.0,
+        "n": 66
+      },
+      "dd month yyy": {
+        "acc": 1.0,
+        "n": 58
+      },
+      "mon dd yyyy": {
+        "acc": 1.0,
+        "n": 52
+      },
+      "Mon dd, yyyy": {
+        "acc": 1.0,
+        "n": 51
+      },
+      "month dd yyyy": {
+        "acc": 1.0,
+        "n": 50
+      },
+      "month dd, yyyy": {
+        "acc": 1.0,
+        "n": 49
+      },
+      "Month dd, yyyy": {
+        "acc": 1.0,
+        "n": 47
+      },
+      "dd Month yyy": {
+        "acc": 1.0,
+        "n": 45
+      },
+      "dd Mon yyy": {
+        "acc": 1.0,
+        "n": 40
+      },
+      "mon dd, yyyy": {
+        "acc": 1.0,
+        "n": 35
+      },
+      "Mon dd yyyy": {
+        "acc": 1.0,
+        "n": 34
+      },
+      "dd mon yyy": {
+        "acc": 1.0,
+        "n": 29
+      },
+      "month dd yyy": {
+        "acc": 1.0,
+        "n": 27
+      },
+      "Month dd, yyy": {
+        "acc": 1.0,
+        "n": 25
+      },
+      "Mon dd, yyy": {
+        "acc": 1.0,
+        "n": 24
+      },
+      "Month dd yyy": {
+        "acc": 1.0,
+        "n": 20
+      },
+      "mon dd yyy": {
+        "acc": 1.0,
+        "n": 19
+      },
+      "d month yyyy": {
+        "acc": 1.0,
+        "n": 17
+      },
+      "month dd, yyy": {
+        "acc": 1.0,
+        "n": 16
+      },
+      "mon dd, yyy": {
+        "acc": 1.0,
+        "n": 16
+      },
+      "Mon dd yyy": {
+        "acc": 1.0,
+        "n": 15
+      },
+      "d Month yyyy": {
+        "acc": 1.0,
+        "n": 12
+      },
+      "d Mon yyyy": {
+        "acc": 1.0,
+        "n": 12
+      },
+      "d mon yyyy": {
+        "acc": 1.0,
+        "n": 12
+      },
+      "month d, yyyy": {
+        "acc": 1.0,
+        "n": 11
+      },
+      "month d yyyy": {
+        "acc": 1.0,
+        "n": 9
+      },
+      "mon d yyyy": {
+        "acc": 1.0,
+        "n": 9
+      },
+      "Month d yyyy": {
+        "acc": 1.0,
+        "n": 8
+      },
+      "Month d, yyyy": {
+        "acc": 1.0,
+        "n": 7
+      },
+      "d mon yyy": {
+        "acc": 1.0,
+        "n": 7
+      },
+      "Month d yyy": {
+        "acc": 1.0,
+        "n": 6
+      },
+      "Mon d yyyy": {
+        "acc": 1.0,
+        "n": 6
+      },
+      "mon d, yyyy": {
+        "acc": 1.0,
+        "n": 6
+      },
+      "d month yyy": {
+        "acc": 1.0,
+        "n": 5
+      },
+      "d Mon yyy": {
+        "acc": 1.0,
+        "n": 5
+      },
+      "Mon d, yyyy": {
+        "acc": 1.0,
+        "n": 5
+      },
+      "Mon d yyy": {
+        "acc": 1.0,
+        "n": 4
+      },
+      "month d yyy": {
+        "acc": 1.0,
+        "n": 4
+      },
+      "d Month yyy": {
+        "acc": 1.0,
+        "n": 4
+      },
+      "Mon d, yyy": {
+        "acc": 1.0,
+        "n": 3
+      },
+      "mon d yyy": {
+        "acc": 1.0,
+        "n": 3
+      },
+      "mon d, yyy": {
+        "acc": 1.0,
+        "n": 2
+      },
+      "Month d, yyy": {
+        "acc": 1.0,
+        "n": 1
+      },
+      "month d, yyy": {
+        "acc": 1.0,
+        "n": 1
+      }
+    },
+    "generated_test": {
+      "exact_match": 1.0,
+      "char_accuracy": 1.0,
+      "year_accuracy": 1.0,
+      "month_accuracy": 1.0,
+      "day_accuracy": 1.0,
+      "valid_date_rate": 1.0,
+      "by_kind": {
+        "MM/DD/YYYY": {
+          "acc": 1.0,
+          "n": 300
+        },
+        "YYYY-MM-DD": {
+          "acc": 1.0,
+          "n": 300
+        },
+        "word, other years": {
+          "acc": 1.0,
+          "n": 509
+        },
+        "word, year 500-2030": {
+          "acc": 1.0,
+          "n": 91
+        }
+      },
+      "errors": []
+    }
+  },
+  "custom_inputs": {
+    "3 may 1979": "19790503",
+    "5 April 09": "00090405",
+    "21th of August 2016": "20160821",
+    "Tue 10 Jul 2007": "20070710",
+    "Saturday May 9 2018": "20180509",
+    "March 3 2001": "20010303",
+    "March 3rd 2001": "20010303",
+    "1 March 2001": "20010301",
+    "12/25/2020": "20201225",
+    "2020-12-25": "20201225",
+    "feb 29, 2000": "20000229",
+    "31 dec 1999": "19991231",
+    "27 august 4000": "40000827",
+    "25 feb 4015": "40150225",
+    "25 feb 3010": "30100225",
+    "3/7/2020": "20200307"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0007621592544367,
+      "val_loss": 0.05840175971388817,
+      "val_exact": 0.9633180491871614,
+      "val_char": 0.9920279283034598
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3184326174188082,
+      "val_loss": 0.03621292486786842,
+      "val_exact": 1.0,
+      "val_char": 1.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3061248778391516,
+      "val_loss": 0.037421926856040955,
+      "val_exact": 1.0,
+      "val_char": 1.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3032068065954622,
+      "val_loss": 0.03855692595243454,
+      "val_exact": 1.0,
+      "val_char": 1.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3031350884397151,
+      "val_loss": 0.03979894146323204,
+      "val_exact": 1.0,
+      "val_char": 1.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3011018192093494,
+      "val_loss": 0.04005003347992897,
+      "val_exact": 1.0,
+      "val_char": 1.0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.30046771759455587,
+      "val_loss": 0.04067253693938255,
+      "val_exact": 1.0,
+      "val_char": 1.0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3001778733733628,
+      "val_loss": 0.04136941209435463,
+      "val_exact": 0.9995831596498541,
+      "val_char": 0.9999478949562317
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.29990168805860795,
+      "val_loss": 0.04141930118203163,
+      "val_exact": 1.0,
+      "val_char": 1.0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.2996669427006181,
+      "val_loss": 0.04159232974052429,
+      "val_exact": 1.0,
+      "val_char": 1.0
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.29951404712868585,
+      "val_loss": 0.04158551245927811,
+      "val_exact": 1.0,
+      "val_char": 1.0
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.29941739853945243,
+      "val_loss": 0.041630372405052185,
+      "val_exact": 1.0,
+      "val_char": 1.0
+    }
+  ]
+}
